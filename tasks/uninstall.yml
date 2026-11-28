@@ -43,6 +43,7 @@
               {{ hubsite_container_network }}
           register: hubsite_network_deletion_result
           changed_when: hubsite_container_network in hubsite_network_deletion_result.stdout
+          failed_when: hubsite_network_deletion_result.rc != 0 and 'not found' not in hubsite_network_deletion_result.stderr
 
     - name: Ensure Hubsite path does not exist
       ansible.builtin.file:
