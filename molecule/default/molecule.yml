@@ -59,8 +59,7 @@ provisioner:
         hubsite_subtitle: Services running on this Molecule test host
 
         # Hubsite renders a page out of the services it is told about, so a
-        # scenario that configures none of them would serve an empty list and
-        # could not tell a working installation apart from a bare nginx.
+        # scenario that configures none of them would serve an empty list.
         #
         # Two entries, because the page template treats them differently: one
         # with a logo (which the role also has to copy to the assets

@@ -49,7 +49,7 @@ Currently there is one testing scenario available.
 
 Tests a standard Hubsite installation.
 
-Hubsite is a static page rendered out of the list of services it is told about, and served by the official nginx container image. The scenario therefore configures a couple of service entries and then checks that the served page actually carries them — a bare nginx container answers `/` with a 200 too, so only the rendered content tells the two apart.
+Hubsite is a static page rendered out of the list of services it is told about, and served by the official nginx container image. The scenario therefore configures a couple of service entries and then checks that the served page actually carries them.
 
 ## Running
 
