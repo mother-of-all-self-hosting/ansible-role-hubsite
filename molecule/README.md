@@ -43,13 +43,17 @@ pip3 install -r ./molecule/requirements.txt
 
 ## Scenarios
 
-Currently there is one testing scenario available.
+Currently these testing scenarios are available:
 
 ### `default`
 
 Tests a standard Hubsite installation.
 
 Hubsite is a static page rendered out of the list of services it is told about, and served by the official nginx container image. The scenario therefore configures a couple of service entries and then checks that the served page actually carries them.
+
+### `default-stale-container`
+
+Tests that Hubsite is still considered to need a restart when its configuration changed, but the service was not restarted afterwards (e.g. because a previous run failed midway).
 
 ## Running
 
